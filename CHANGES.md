@@ -50,6 +50,13 @@
 
   * [#25](https://github.com/mcflugen/py-richdem/issues/25)
 
+### Fixed
+
+* Removed a `datetime.datetime.utcnow` deprecation warning
+  when recording processing history on Python 3.12 and later.
+
+  * [#37](https://github.com/mcflugen/py-richdem/pull/37)
+
 ### Build
 
 * Moved the package to a *src-layout*.
