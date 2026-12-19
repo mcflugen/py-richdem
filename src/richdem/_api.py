@@ -27,7 +27,9 @@ def _add_analysis(rda, analysis):
         raise TypeError("An rdarray or rd3array is required!")
 
     metastr = "\n{nowdate} | {verstr} | {analysis}".format(
-        nowdate=datetime.datetime.utcnow().strftime("%Y-%m-%d %H:%M:%S.%f UTC"),
+        nowdate=datetime.datetime.now(datetime.UTC).strftime(
+            "%Y-%m-%d %H:%M:%S.%f UTC"
+        ),
         verstr=_format_richdem_version(),
         analysis=analysis,
     )
